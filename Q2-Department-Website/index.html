@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>Creative Technologies | Air University</title>
+        <meta content="Department of Creative Technologies, Air University, Islamabad: BS Software Engineering, Artificial Intelligence and Data Science." name="description"/>
+        <meta content="#0a2a5e" name="theme-color"/>
+        <link href="style.css" rel="stylesheet"/>
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <!-- Navigation header -->
+        <header>
+            <div class="wrap nav">
+                <a class="brand" href="#home">
+                    <span class="mark">AU</span>
+                    <span>AIR UNIVERSITY</span>
+                </a>
+                <button aria-controls="links" aria-expanded="false" aria-label="Toggle navigation" id="menu">☰</button>
+                <nav id="links">
+                    <a href="#home">Home</a>
+                    <a href="#programs">Programs</a>
+                    <a href="#faculty">Faculty</a>
+                    <a class="nav-cta" href="#admission">Admission inquiry ↗</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <!-- Home section -->
+            <section class="hero" id="home">
+                <div class="wrap hero-grid">
+                    <div>
+                        <p class="eyebrow">FACULTY OF COMPUTING &amp; ARTIFICIAL INTELLIGENCE</p>
+                        <h1>Where creativity<br/>meets <em>technology.</em></h1>
+                        <p class="intro">Welcome to the Department of Creative Technologies at Air University. Explore the intersection of software, artificial intelligence and data, and develop the skills to build a better digital future.</p>
+                        <div class="actions">
+                            <a class="button" href="#programs">Explore programs →</a>
+                            <a class="outline" href="#admission">Admission inquiry</a>
+                        </div>
+                    </div>
+                    <img alt="Ground-level view of Air University Islamabad academic building" class="hero-art" src="images/campus.webp"/>
+                </div>
+                <div class="wrap hero-bottom">
+                    <span class="hero-line"></span>
+                    <p>Imagine. Innovate. Inspire.</p>
+                    <span class="hero-line"></span>
+                </div>
+            </section>
+            <!-- Academic programs section -->
+            <section class="section wrap" id="programs">
+                <p class="eyebrow">01 / LEARN WITH PURPOSE</p>
+                <h2>Academic programs</h2>
+                <p class="lead">Find your direction in the rapidly evolving world of computing.</p>
+                <div class="program-grid">
+                    <article class="card">
+                        <img alt="Software development workspace with source code" src="images/software-engineering.webp"/>
+                        <div class="content">
+                            <span class="tag">BSSE · Undergraduate</span>
+                            <h3>Software Engineering</h3>
+                            <p>Design, develop and test reliable software systems. Explore programming, software architecture and modern development practices.</p>
+                            <a onclick="selectProgram('BSSE')" href="#admission">Inquire about BSSE →</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img alt="Artificial intelligence processor on a circuit board" src="images/artificial-intelligence.webp"/>
+                        <div class="content">
+                            <span class="tag">BSAI · Undergraduate</span>
+                            <h3>Artificial Intelligence</h3>
+                            <p>Discover machine learning, intelligent systems and computer vision to solve complex real-world problems.</p>
+                            <a onclick="selectProgram('BSAI')" href="#admission">Inquire about BSAI →</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img alt="Laptop displaying data analytics charts" src="images/data-science.webp"/>
+                        <div class="content">
+                            <span class="tag">BSDS · Undergraduate</span>
+                            <h3>Data Science</h3>
+                            <p>Transform data into meaningful insights through statistics, analytics, visualization and predictive modeling.</p>
+                            <a onclick="selectProgram('BSDS')" href="#admission">Inquire about BSDS →</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Faculty members section -->
+            <section class="section faculty" id="faculty">
+                <div class="wrap">
+                    <p class="eyebrow">02 / PEOPLE BEHIND THE PROGRESS</p>
+                    <h2>Meet our faculty</h2>
+                    <p class="lead">Learn from educators who guide and inspire the next generation.</p>
+                    <div class="faculty-grid">
+                        <article class="person">
+                            <img alt="Dr. Mehdi Hassan" src="images/dean.jpg"/>
+                            <div class="content">
+                                <span class="tag">Dean</span>
+                                <h3>Dr. Mehdi Hassan</h3>
+                                <p>Dean FCAI · Tenured Professor</p>
+                            </div>
+                        </article>
+                        <article class="person">
+                            <img alt="Dr. Imran Ihsan" src="images/hod.jpg"/>
+                            <div class="content">
+                                <span class="tag">Head of Department</span>
+                                <h3>Dr. Imran Ihsan</h3>
+                                <p>Chair, Creative Technologies · Associate Professor</p>
+                            </div>
+                        </article>
+                        <article class="person">
+                            <img alt="Mr. Sharif Hussain" src="images/sharif.jpg"/>
+                            <div class="content">
+                                <span class="tag">Favourite Faculty</span>
+                                <h3>Mr. Sharif Hussain</h3>
+                                <p>Lecturer · Software Engineering</p>
+                            </div>
+                        </article>
+                        <article class="person">
+                            <img alt="Mr. Ali Javed Pirzada" src="images/ali.jpg"/>
+                            <div class="content">
+                                <span class="tag">Class Advisor</span>
+                                <h3>Mr. Ali Javed Pirzada</h3>
+                                <p>Lecturer · Software Engineering</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- Admission inquiry section -->
+            <section class="section wrap admission" id="admission">
+                <div>
+                    <p class="eyebrow">03 / YOUR NEXT CHAPTER</p>
+                    <h2>Start your<br/>journey here.</h2>
+                    <p class="lead">Interested in joining Air University? Complete the admission inquiry form to explore your next step.</p>
+                    <p class="note">Student project demonstration. This form validates your details locally; it does not send them to the university.</p>
+                </div>
+                <form id="inquiry" novalidate="">
+                    <h3>Admission inquiry</h3>
+                    <p>All five fields are required.</p>
+                    <div class="form-grid">
+                        <div>
+                            <label for="name">Full name</label>
+                            <input aria-describedby="name-error" autocomplete="name" id="name" name="name" placeholder="Your full name" required=""/>
+                            <small class="error" id="name-error"></small>
+                        </div>
+                        <div>
+                            <label for="email">Email address</label>
+                            <input aria-describedby="email-error" autocomplete="email" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+                            <small class="error" id="email-error"></small>
+                        </div>
+                        <div>
+                            <label for="mobile">Mobile number</label>
+                            <input aria-describedby="mobile-error" autocomplete="tel" id="mobile" name="mobile" placeholder="03XX XXXXXXX" required="" type="tel"/>
+                            <small class="error" id="mobile-error"></small>
+                        </div>
+                        <div>
+                            <label for="program">Select academic program</label>
+                            <select aria-describedby="program-error" id="program" name="program" required="">
+                                <option value="">Choose a program</option>
+                                <option value="BSSE">BS Software Engineering</option>
+                                <option value="BSAI">BS Artificial Intelligence</option>
+                                <option value="BSDS">BS Data Science</option>
+                            </select>
+                            <small class="error" id="program-error"></small>
+                        </div>
+                        <div class="full">
+                            <label for="description">Inquiry description</label>
+                            <textarea aria-describedby="description-error" id="description" name="description" placeholder="How can we help you?" required="" rows="4"></textarea>
+                            <small class="error" id="description-error"></small>
+                        </div>
+                    </div>
+                    <button class="button" type="submit">Submit inquiry →</button>
+                    <p aria-live="polite" id="status" role="status"></p>
+                </form>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer>
+            <div class="wrap footer">
+                <div>
+                    <strong>AIR UNIVERSITY</strong>
+                    <p>Department of Creative Technologies · Islamabad, Pakistan</p>
+                </div>
+                <div>
+                    <p>© 2026 · Student web development project</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
